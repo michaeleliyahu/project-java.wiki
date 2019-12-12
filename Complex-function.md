@@ -1,5 +1,8 @@
 # Complex function
 
+Complex function is built by two functions and an operation.
+
+
 
 
 
