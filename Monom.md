@@ -2,6 +2,10 @@
 
 In mathematics, a monomial is, roughly speaking, a polynomial which has only one term. 
 
+# List of functions:
+Monom, get_coefficient, get_power, derivative, f, isZero, add, multipy, toString, equals, set_coefficient, set_power, getNewZeroMonom, initFromString, copy.
+
+
 # Conditions for proper monom:
 * The first letter could be a number or "x" or "-". 
 * In case that "x" is not the first letter, Before "x", must be a number. 
