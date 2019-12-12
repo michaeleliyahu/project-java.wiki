@@ -1,8 +1,8 @@
 # Polynom
 Polynomial is an expression consisting of variables and coefficients.
 
-# Polynom class:
-polynomial is an expression consisting of variables (also called indeterminates) and coefficients.
+# List of functions:
+Polynom, f, add, substract, multiply, equals, isZero, root, copy, derivative, toString, area, Iterator, initFromString.
 
 
 # Conditions for proper polynomial:
