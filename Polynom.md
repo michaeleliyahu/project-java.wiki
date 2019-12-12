@@ -1,6 +1,10 @@
 # Polynom
 Polynomial is an expression consisting of variables and coefficients.
 
+# Polynom class:
+polynomial is an expression consisting of variables (also called indeterminates) and coefficients.
+
+
 # Conditions for proper polynomial:
 * All the condition of the monom.
 * Between monomies, There can only be add and subtraction(no multiplication or division).
