@@ -12,9 +12,7 @@ We are students at Ariel University. Over the last few weeks we have created a p
 
 The graph will be :
 
-![]([url=http://www.up2me.co.il/v.php?file=55306769.jpg][img]http://www.up2me.co.il/thumbs/55306769.jpg[/img][/url])
-
-
+![](http://www.up2me.co.il/imgs/55306769.jpg)
 
 
 
