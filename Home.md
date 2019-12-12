@@ -1,8 +1,7 @@
 Welcome to the Ex1 project wiki of Tomer and Michael!
 We are students at Ariel University. Over the last few weeks we have created a project that deals with several types of functions.
 
-**Example**
-
+# **Example:**
 1) f(x)= plus(-1.0x^4 +2.4x^2 +3.1,+0.1x^5 -1.2999999999999998x +5.0)
 2) f(x)= plus(div(+1.0x +1.0,mul(mul(+1.0x +3.0,+1.0x -2.0),+1.0x -4.0)),2.0)
 3) f(x)= div(plus(-1.0x^4 +2.4x^2 +3.1,+0.1x^5 -1.2999999999999998x +5.0),-1.0x^4 +2.4x^2 +3.1)
